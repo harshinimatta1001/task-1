@@ -1,0 +1,42 @@
+
+{
+    "website": "QuickServe",
+    "services": [
+        {
+            "id": "cleaning",
+            "name": "Home Cleaning",
+            "price": 799
+        },
+        {
+            "id": "plumbing",
+            "name": "Plumbing",
+            "price": 599
+        },
+        {
+            "id": "electrical",
+            "name": "Electrical Service",
+            "price": 999
+        }
+    ]
+}
+
+{
+    "website": "QuickServe",
+    "services": [
+        {
+            "id": "cleaning",
+            "name": "Home Cleaning",
+            "price": 799
+        },
+        {
+            "id": "plumbing",
+            "name": "Plumbing",
+            "price": 599
+        },
+        {
+            "id": "electrical",
+            "name": "Electrical Service",
+            "price": 999
+        }
+    ]
+}
